@@ -18,8 +18,8 @@ When I'm not coding find me taking photos or trying to send my kite at the neare
  ```ruby
  class Anton
    def initialize
-     @name = 'Anton Panteleev'
-     @work = 'SOftware Engineer'
+     @name = 'Anton'
+     @work = 'Software Engineer'
      @education = [ 'Auckland University of Technology', 'Moscow State University of Civil Engineering', 'Le Wagon' ]
      @hobbies = [ 'Kitesurfing', 'Camping', 'Motorcycling', 'Longboarding' ]
    end
