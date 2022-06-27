@@ -18,7 +18,7 @@
 ```ruby
 class Anton
   def initialize
-    @name = 'Anton Paneleev'
+    @name = 'Anton'
     @work = 'Full-Stack Software Engineer and Data Scientist'
     @education = [ 'Auckland University of Technology',
                    'Moscow State University of Civil Engineering',
