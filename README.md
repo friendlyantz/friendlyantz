@@ -27,13 +27,11 @@ class Anton
     @work = 'FinTech Software Engineer'
     @education = [ 'Auckland University of Technology',
                    'Moscow State University of Civil Engineering',
-                   'Le Wagon' 
-                  ]
+                   'Le Wagon' ]
     @hobbies = [  'Kitesurfing', 
                   'Camping',
                   'Motorcycling',
-                  'Longboarding'
-                ]
+                  'Longboarding' ]
   end
 
   def current_location
@@ -43,8 +41,7 @@ class Anton
   def previous_locations
     [ 'Brisbane, Australia',
       'Auckland, New Zealand',
-      'Moscow, Russia'
-    ]
+      'Moscow, Russia' ]
   end
 end
 ```
