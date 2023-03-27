@@ -24,7 +24,7 @@
 class Anton
   def initialize
     @name = 'Anton Panteleev'
-    @work = 'Full-Stack Software Engineer and Data Scientist'
+    @work = 'FinTech Software Engineer'
     @education = [ 'Auckland University of Technology',
                    'Moscow State University of Civil Engineering',
                    'Le Wagon' 
