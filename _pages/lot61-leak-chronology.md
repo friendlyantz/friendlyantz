@@ -1,7 +1,8 @@
 ---
 title: Unit 51 Water Ingress — Chronology of Events and Lot 61 Inaction
-excerpt: A dated, sourced record of water ingress into Unit 51, 13 The Esplanade St Kilda from Lot 61 above — from first report in November 2025 to the unresolved position in August 2026.
+excerpt: A dated, sourced record of water ingress into Unit 51, 13 The Esplanade St Kilda from Lot 61 above — from first report in November 2025 to the unresolved position in November 2026.
 date: 2026-08-16
+last_modified_at: 2026-11-30
 toc: true
 toc_sticky: true
 categories:
@@ -27,7 +28,7 @@ This page is a chronology of water ingress into **Unit 51, 13 The Esplanade, St 
 | -------------------------- | ---------------------------------------------------------------------------------------------- |
 | Affected lot               | Unit 51, 13 The Esplanade, St Kilda VIC 3182 (author/owner-occupier - Anton Panteleev)         |
 | Source lot                 | Unit 61, directly above Unit 51 (Level 6)                                                      |
-| Owners Corporation manager | Montana Burnett, Senior Owners Corporation Manager, MICM                                       |
+| Owners Corporation manager | Montana Burnett, Senior Owners Corporation Manager, MICM (to November 2026); Kristina Mccleary, MICM (from November 2026) |
 | Unit 61 managing agent     | George Matis, Nelson Alexander (Senior Property Manager in 2025; Department Manager from 2026) |
 | OC plumbers                | Distinction Plumbing and Gas                                                                   |
 | Unit 61's plumbers         | Plumbsmart / Moate Plumbing Pty Ltd                                                            |
@@ -88,18 +89,30 @@ This page is a chronology of water ingress into **Unit 51, 13 The Esplanade, St 
 | 14 Aug 2026 | U51 following up with OC to escalate further. matters still unresolved |
 | 15 Aug 2026 | premises are still  unlivable, damage to contents is ongoing due to the unresolved leak, humid/mouldy environment |
 
+**Phase 5 — Insurance claim, wall sealed and still wet (August–November 2026)**
+
+| Date | Event |
+| --- | --- |
+| 14 Aug 2026 | OC building insurance claim form submitted |
+| **3 Sep 2026** | Lot 61's agent says no specific defect found. **No repair timeframe** |
+| 17 Sep 2026 | OC asks for the claim form to list building damage only |
+| **13 Nov 2026** | Building-only form re-sent. **Affected wall sealed in plastic by my insurer** |
+| **13–30 Nov 2026** | **Wall still wet**, condensation under the plastic, mould growing. Premises unlivable |
+| **30 Nov 2026** | **Building insurance inspection, 10:30am** |
+
 ### Where it stands
 
-| Measure                                                                               | Elapsed as at 16 August 2026 |
-| ------------------------------------------------------------------------------------- | ---------------------------- |
-| Since the leak was **first reported** (8 November 2025)                               | **281 days** (~9 months)     |
-| Since the **major ingress began** (31 May 2026)                                       | **77 days**                  |
-| Since OC plumbers **identified the source** as Unit 61's hot water line (4 June 2026) | **73 days**                  |
-| Since the Austest report indicated the **leak origin is on Level 6** (14 July 2026)   | **33 days**                  |
-| Permanent repair to Unit 61 pipework completed                                        | **None confirmed**           |
-| Repair timeframe provided                                                             | **None**                     |
-| Insurer / liability contact provided by Unit 61                                       | **None provided**            |
-| Remediation of mould, carpet, furniture, ceiling and walls                            | **Not commenced**            |
+| Measure                                                                               | Elapsed as at 30 November 2026 |
+| ------------------------------------------------------------------------------------- | ------------------------------ |
+| Since the leak was **first reported** (8 November 2025)                               | **387 days** (over a year)     |
+| Since the **major ingress began** (31 May 2026)                                       | **183 days** (~6 months)       |
+| Since OC plumbers **identified the source** as Unit 61's hot water line (4 June 2026) | **179 days**                   |
+| Since the Austest report indicated the **leak origin is on Level 6** (14 July 2026)   | **139 days**                   |
+| Permanent repair to Unit 61 pipework completed                                        | **None confirmed**             |
+| Repair timeframe provided                                                             | **None**                       |
+| Insurer / liability contact provided by Unit 61                                       | **None provided**              |
+| OC building insurance claim number                                                    | **Not provided**               |
+| Remediation of mould, carpet, furniture, ceiling and walls                            | **Not commenced**              |
 
 <!-- IMAGE: overview photo of the affected bedroom ceiling/wall -->
 
@@ -270,27 +283,46 @@ Austest Pipeline Solutions, **Leak Detection Report, Job No. 30345**, prepared f
 
 **12 August 2026** — some rotten and mouldy furniture removed, health impact reported, and request for insurer details made. Lot61 agent deflects responsibility and asks if I have insurance.
 
-**12 August 2026** — I press for a repair timeframe:
+**13 August 2026** — I press for a repair timeframe:
 
 > "Please advise whether you have now confirmed a timeframe to fix the leak. **Water is still seeping into my apartment**, causing further damage to my property and potentially affecting the building structure… As stated in my previous email, I require this to be addressed within 10 working days. Please also confirm the appropriate contact for liability and damages."
 
-He asks Plumbsmart to urgently review.
+George replies: *"Apologies, I was under the assumption the leak had resolved… We were simply getting a quote for the pipework however there was no active leak that was ongoing."* He asks Plumbsmart to urgently review.
 
-**13 August 2026** — I supply further photographs and escalating matters further with OC and other parties.
+**13 August 2026** — I supply further photographs and escalate the matter further with the OC and other parties: *"It is substantially affecting my health now and i need to seek temporary accomodation until this is resolved."*
 
 <!-- IMAGE: August 2026 — current condition, temporary accommodation -->
+
+### August–November 2026: insurance claim, wall sealed, still wet
+
+**14 August 2026** — I submit the OC building insurance claim form.
+
+**3 September 2026** — Lot 61's agent says no specific defect has been found and gives **no repair timeframe**. This ignores the 4 June finding by the OC plumbers that the source was Unit 61's hot water line.
+
+**17 September 2026** — The OC asks me to resubmit the form listing building damage only.
+
+**13 November 2026** — I re-send the building-only form. **My insurer seals the affected wall in plastic.**
+
+**25 November 2026** — I report to the OC: *"Condensation is now forming on the inside of the sheet, and mould is growing again on the wall behind it."* The OC replies that the building has a new manager and the claim has been lodged with the broker. No claim number is provided.
+
+**13–30 November 2026** — The wall is still wet, with significant condensation under the plastic and mould growing. **The premises remain unlivable.**
+
+**30 November 2026** — Building insurance inspection scheduled for 10:30am.
+
+<!-- IMAGE: November 2026 — condensation under the plastic seal, mould regrowth -->
 
 ---
 
 
 ### Pattern
 
-Across nine months, every step forward was initiated by me or by the Owners Corporation manager. On the record above, Unit 61's agent:
+Across more than a year, every step forward was initiated by me or by the Owners Corporation manager. On the record above, Unit 61's agent:
 
 - did not respond to the OC manager's calls (March 2026) or emails (June 2026) in a reasonable time or without repeated follow-up;
 - took six days to answer a one-line access question while a detectable leak was active (April 2026);
 - did not isolate the water line after the cause was identified, despite two written requests (June 2026);
 - made first contact with the affected owner only after seventeen days and a direct approach (June 2026);
+- gave no repair timeframe and no insurer details (as at November 2026).
 
 The cumulative effect was that an intermittent leak, detectable in early June, was allowed to run until the affected room was un-livable — and remained un-repaired and un-remediated for months after the flooding began.
 
@@ -320,11 +352,12 @@ Agent only responded on the 17th June, when the substantial damage was done and 
 - Prolonged exposure to mould and damp conditions across **months** of continuous ingress and subsequent contamination — from the first mould observed in November 2025, through the sustained flooding of 31 May to 19 June 2026, and continuing while the affected materials remain in place.
 - Bedroom rendered unlivable. Sleeping away from home from the week of 8 June 2026 (*"I have to sleep outside my home since last week"* — 17 June 2026).
 - Health effects reported to Unit 61's agent on 11 August 2026 (*"the mould is substantially affecting my health now"*) and again on 13 August 2026 (*"It is substantially affecting my health now and i need to seek temporary accomodation until this is resolved"*).
+- Symptoms reported on 18 August 2026: eye irritation, migraines and difficulty breathing.
 
 ### Building fabric and fitout
 
 - Ceiling: water staining and damage(bedroom and closet/powder-room). Restoration required.
-- Walls: seepage through brickwork and staining across the powder-room and bedroom sides of the affected wall. Restoration required.
+- Walls: seepage through brickwork and staining across the powder-room and bedroom sides of the affected wall. Restoration required. Still wet under a plastic seal as at November 2026.
 - **Carpet: flooded and saturated over an extended period. Requires full replacement** — cleaning is not sufficient where the underlay and slab interface have been wet for weeks.
 - Wall cabinets replaced at my own cost following the November 2025 event, before the 2026 recurrence.
 
@@ -345,8 +378,8 @@ Agent only responded on the 17th June, when the substantial damage was done and 
 ### Costs and consequential loss
 
 - 2weeks of running heaters and fans continuously to dry the affected area , with associated electricity cost.
-- Temporary accommodation required whole June 2026 till early July, and again as at August 2026 when mould contamination became catastrophic
-- Time and expense incurred over nine months pursuing investigation, isolation and repair across two email chains, plumbing contractors and multiple follow-ups.
+- Temporary accommodation required whole June 2026 till early July, and again from August 2026 when mould contamination became catastrophic.
+- Time and expense incurred over more than a year pursuing investigation, isolation and repair across two email chains, plumbing contractors and multiple follow-ups.
 
 <!-- IMAGE: damage gallery — carpet, bed frame, oak cabinets and cabinet backs, ceiling, walls -->
 
@@ -356,12 +389,14 @@ Agent only responded on the 17th June, when the substantial damage was done and 
 
 ## Outstanding requests
 
-As at 16 August 2026, the following remain outstanding from Unit 61 and its managing agent:
+As at 30 November 2026, the following remain outstanding from Unit 61 and its managing agent:
 
 1. Written confirmation of **permanent repair or replacement of Unit 61's pipework**
 2. A **concrete remediation plan and timeframe** for mould treatment, carpet replacement, damaged furniture and belongings, and ceiling and wall restoration in bedroom and closet.
 3. **Insurer and liability details** for the Unit 61 owner, and lodgement of a claim
 4. **Assessment and payment or reimbursement** of remediation and damage costs, including cleaning and drying costs and reasonable consequential loss.
+
+5. From the OC: the **building insurance claim number**, and **drying and mould treatment** of the affected wall.
 
 All rights are reserved, including to seek relief through VCAT or another appropriate forum if the matter is not resolved urgnetly.
 
