@@ -12,7 +12,6 @@ tags:
   - vm
 ---
 
-> WIP
 
 # Considerations
 
@@ -70,18 +69,24 @@ qm importdisk 100 /root/haos_image local-lvm --format qcow2
 {% gist 5a5978180f7a6bc50818164fa453efcb %}
 
 
-# M5 Atom Echo
 
-in **Chrome**!!! open [official home RTFM](https://www.home-assistant.io/voice_control/thirteen-usd-voice-remote/#to-delete-the-atom-echo-configuration-from-esphome)
-after installing, go to HAOS, the device should be discovered -> type you network credentials 
-
-# Awtrix
-
-web ui password in 2-nd `Icons` tab!!!
-## icons
-5282
-44873
-7823
 
 # MQTT co2 sensirion
 vscode - edit sensors under mqtt
+
+# Bluetooth
+in terminal
+
+```bash
+bluetoothctl list                # Bluetooth adapters
+bluetoothctl devices Paired      # devices paired on the default adapter
+pactl list sinks short           # which bluez_sink is active right now
+
+
+bluetoothctl trust 53:4A:52:90:00:D7
+bluetoothctl connect 53:4A:52:90:00:D7
+sleep 5
+pactl set-default-sink bluez_sink.53_4A_52_90_00_D7.a2dp_sink
+pactl list sinks short    # should now list the bluez_sink
+
+```
