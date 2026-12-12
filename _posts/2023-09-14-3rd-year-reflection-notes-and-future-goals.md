@@ -26,13 +26,13 @@ It has been three years now since I switched into tech, here is the gist:
    holistic understanding of technologies. Yet, it's the mastery of a specific
    niche that truly empowers you and makes you an unstoppable force.
 
-3. The current landscape of tech, overloaded by powerpoint experts, often
+3. The current landscape of tech, overloaded by PowerPoint experts, often
    prioritizing short-term gains, sometimes at the expense of ethics, leaving
    those passionate about long-term projects disheartened. However, there's a
    glimmer of hope – there are still tech companies out there guided by tech
    enthusiasts, who remain dedicated to making a positive impact. Consider
-   aligning yourself with them, work hard and dont give up.   Doing a
-   meaningful and fulfilling work does not cause burnouts.
+   aligning yourself with them, work hard and don't give up. Doing
+   meaningful and fulfilling work does not cause burnout.
 
 ---
 

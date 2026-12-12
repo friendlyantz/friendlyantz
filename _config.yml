@@ -125,7 +125,7 @@ author:
     - label: "CV"
       icon: "fas fa-fw fa-envelope-square"
       url: "https://friendlyantz.github.io/cv/" 
-    - label: "Bussiness Card"
+    - label: "Business Card"
       icon: "fas fa-fw fa-link"
       url: "https://hihello.me/p/db5da52c-99b3-4945-b2f9-259e398f6541"
     - label: "Twitter"
@@ -201,6 +201,12 @@ exclude:
   - tmp
   - /docs # ignore Minimal Mistakes /docs
   - /test # ignore Minimal Mistakes /test
+  - mise.toml
+  - minimal-mistakes-jekyll.gemspec
+  - staticman.yml
+  - banner.js
+  - temp.patch
+  - _learning/2099-06-29-template.md # Obsidian template, not a real note
 keep_files:
   - .git
   - .svn
@@ -327,6 +333,13 @@ defaults:
     values:
       layout: single
       author_profile: true
+  # unlisted: reachable by direct link, hidden from search engines and sitemap
+  - scope:
+      path: "_pages/lot61-leak-chronology.md"
+    values:
+      sitemap: false
+      search: false
+      noindex: true
   # _learning
   - scope:
       path: ""

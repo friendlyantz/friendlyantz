@@ -12,7 +12,6 @@ categories:
 tags:
   - software_engineering
   - learning
-  - template
 toc: true
 toc_sticky: true
 # toc_label: "My Table of Contents"
@@ -53,13 +52,13 @@ toc_sticky: true
 ```ruby
 `perform_async`/`perform_later` 
 vs 
-`perform_at`/`perform_now`
+`perform_at`/`set(wait_until:).perform_later`
 
 ```
 
-`BigO(N)` 
+`O(1)` 
 vs 
-`BigO(N * log (N)`
+`O(log N)`
 
 ---
 

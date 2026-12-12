@@ -1,6 +1,6 @@
 ---
-title: "notes on Book: 'Designing Data Intensive Applications'"
-excerpt: fantastic book structurising knowledgebase for data intensive apps
+title: "Notes on the book 'Designing Data-Intensive Applications'"
+excerpt: fantastic book structuring knowledge for data-intensive apps
 collection: learning
 categories:
   - software_engineering
@@ -17,7 +17,7 @@ toc: true
 
 --- 
 
-# Ch 1: Relible, Scalable and Maintanable Apps
+# Ch 1: Reliable, Scalable and Maintainable Apps
 
 --- 
 
@@ -66,10 +66,10 @@ toc: true
 - fault-tolerant (aka resilient)
 - fault vs failure
 - Define scope of faults - we can't tackle them all (i.e diff region? alien invasion?)
-- Essentially we build reliable sys from unreliable parts (i.e. my Mec*ano kit)
-- we need to deliberatly trigger faults (i.e. kill processe w/o warning). Many bugs are due to poor error handling
+- Essentially we build reliable sys from unreliable parts (e.g. my Meccano kit)
+- we need to deliberately trigger faults (e.g. kill processes w/o warning). Many bugs are due to poor error handling
 - Netflix Chaos Monkey
-- we prever tolerating faults over preventing faults
+- we prefer tolerating faults over preventing faults
 
 ---
 
@@ -121,7 +121,7 @@ toc: true
 
 ---
 
-**Data Storage** and **Data Retrieval** - Data model and it's quering go hand-in-hand
+**Data Storage** and **Data Retrieval** - Data model and its querying go hand-in-hand
 
 ![image](https://github.com/friendlyantz/friendlyantz/assets/70934030/59657b85-580a-4a01-bb98-024734b130f7)
 ![image](https://github.com/friendlyantz/friendlyantz/assets/70934030/07a93a33-d1b7-44be-9b8d-b6637922fec6)
@@ -141,7 +141,7 @@ toc: true
 
 ![image](https://github.com/friendlyantz/friendlyantz/assets/70934030/52d50a5b-6002-417f-a5c7-13170ee35906)
 
-### LSM-Trees - Log Short Merge and SSTables (Sorted String)
+### LSM-Trees - Log-Structured Merge and SSTables (Sorted String Tables)
 
 ![image](https://github.com/friendlyantz/friendlyantz/assets/70934030/0c5937b2-c89b-4564-87ae-6ae10fa2f9db)
 ![image](https://github.com/friendlyantz/friendlyantz/assets/70934030/db580ed1-d2c1-4d95-a312-3045309e8148)

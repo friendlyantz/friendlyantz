@@ -1,5 +1,5 @@
 ---
-title: "My OpenTelemetry talk at Ruby on Rails Oceania in Melbourne slides"
+title: "My OpenTelemetry talk at Ruby on Rails Oceania in Melbourne: slides"
 permalink: /roro-melbourne-open-telemetrry-talk/
 # last_modified_at: 2016-11-03T11:13:12-04:00
 collection: learning
@@ -23,7 +23,7 @@ Sauce: [OpenTelemetry Sandbox Repo with code examples](https://github.com/friend
  
  ---
 
-> UPD: There is a way to include sidekiq supspan into a calling parent Span.
+> UPD: There is a way to include sidekiq sub-span into a calling parent Span.
 > To override default instrumentation options, in `OpenTelemetry::SDK.configure do |c|` block you need  to specify propagation style in the following format:
 > ```ruby
 > c.use 'OpenTelemetry::Instrumentation::Sidekiq', {
@@ -36,9 +36,9 @@ Sauce: [OpenTelemetry Sandbox Repo with code examples](https://github.com/friend
 ## Action Plan
 
 - Part I
-	1. Observabitiy
+	1. Observability
 	2. "Open Telemetry" OS project
-	3. It's components
+	3. Its components
 - Part II - Demo:
 	1. Basic implementation with vanilla Ruby
 	2. Ruby with multiple gems
@@ -94,9 +94,9 @@ OpenTelemetry is:
 
 ---
 
- - It started as a merger of OpenCensus and openTracing 
+ - It started as a merger of OpenCensus and OpenTracing 
  - open-source, vendor agnostic
- - It is part on [CNCF](https://www.cncf.io/projects/opentelemetry/) since 2019 and 2nd most active project after Kubernetes.
+ - It is part of [CNCF](https://www.cncf.io/projects/opentelemetry/) since 2019 and 2nd most active project after Kubernetes.
  - [many popular languages are supported](https://opentelemetry.io/docs/instrumentation/#status-and-releases)
  - a lot of high-calibre contributors (GitHub, Shopify, Google, etc)
 
@@ -184,7 +184,7 @@ and observe Sidekiq tab
  
 ---
 
-### go to Jaeger UI to observe observabity observing our app 
+### go to Jaeger UI to observe observability observing our app 
 http://localhost:16686
 
 ---
@@ -206,8 +206,8 @@ http://localhost:16686
 
 ### Resources:
 1. https://opentelemetry.io/
-2. https://www.jaegertracing.io/ - backend for above (optional, you can use your own existing compatible provider, i.e DataDog, Splunk, etc)
-3. https://youtu.be/Txe4ji4EDUA - fantastic tutorial by NGNIX, which this talk is based on
+2. https://www.jaegertracing.io/ - backend for above (optional, you can use your own existing compatible provider, e.g. Datadog, Splunk, etc)
+3. https://youtu.be/Txe4ji4EDUA - fantastic tutorial by NGINX, which this talk is based on
 4. https://github.com/open-telemetry/opentelemetry-demo - official demo of a shopping app using various languages (mail service is in Ruby)
 5. https://github.com/friendlyantz/open-telemetry-sandbox - my sandbox
 

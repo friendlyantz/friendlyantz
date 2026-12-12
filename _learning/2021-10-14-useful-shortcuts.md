@@ -34,7 +34,7 @@ sfjsdfjk
 | cmd + k              | hprlink               |
 | cmd + e              | preview               |
 | cmd + click_preview  | see diff with preview |
-| cmd + P              | cmd pallete           |
+| cmd + P              | cmd palette           |
 | cmd + opt + click    | multiple cursors      |
 
 
@@ -107,7 +107,7 @@ lalalal_block ^e67fce
 | New Column       |                  |
 | ---------------- | ---------------- |
 | CMD + \	NEW | pane terminals (side by side)
-| CMD + Shift + \ |	side panel to delddete terminal
+| CMD + Shift + \ |	side panel to delete terminal
 | CTRL + SHIFT + \` | new terminal window| 
 | CMD + OPT + arrow	| navigate between panes
 | CTRL + D	| Kill terminal

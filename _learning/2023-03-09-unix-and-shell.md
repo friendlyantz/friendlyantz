@@ -1,5 +1,5 @@
 ---
-title: UNIX SHell
+title: UNIX Shell
 permalink: /unix/
 excerpt: a place for my `sh` scripts and tricks I discover
 collection: learning

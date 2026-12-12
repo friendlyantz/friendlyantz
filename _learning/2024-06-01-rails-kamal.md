@@ -3,6 +3,7 @@
 # author_profile: true
 # title: "Vi Everywhere"
 permalink: /kamal/
+render_with_liquid: false # keeps {{.ID}} etc. literal, same as in Obsidian
 # excerpt: "tbc"
 # last_modified_at: 2016-11-03T11:13:12-04:00
 collection: learning
@@ -19,6 +20,8 @@ tags:
 #     id: _mrF0pp8LIE
 #     provider: youtube
 ---
+
+> Note: written for Kamal 1.x. Kamal 2 (Sept 2024) replaced Traefik with kamal-proxy, which also handles health checks and lets you run several apps on one server, so the Traefik, cord and health-check sections below are outdated.
 
 https://www.youtube.com/watch?v=sPUk9-1WVXI
 
@@ -47,19 +50,22 @@ https://rameerez.com/kamal-tutorial-how-to-deploy-a-postgresql-rails-app/
 
 - deploy lock
 - from VM
+
 ```sh
 docker ps --format "table {{.ID}}\t{{.Names}}\t{{.Status}}\t{{.Ports}}"
 
 sudo docker logs -f container-id
 ```
 - or remote
+
 ```sh
 kamal app logs -f
 ```
-- ssh limitations: if you have remote machines with different users than root and they are vary
-	- dokku, cap rover, capistrano
+- ssh limitations: if you have remote machines with different users than root and they vary
+	- dokku, CapRover, capistrano
 
 # Cloudflare
+
 ```
 proxy:
   ssl: true
@@ -146,6 +152,7 @@ kamal deploy # deploy update versions
 A cord file is created inside `.kamal/cords/[SERVICE]-web-[HASH]` on the host.
 
 The container is started with this cord file mounted inside at `/tmp/kamal-cord` and the health check is modified to check for this file.
+
 ```sh
 docker run (...)
 	--volume $(pwd)/.kamal/cords/[SERVICE]-web-[HASH]:/tmp/kamal-cord 
@@ -265,6 +272,7 @@ kamal app images
 ```
 ---
 # ENV
+
 ```
   # config/deploy.yml
 

@@ -26,7 +26,7 @@ end
 ```
 
 2. `Queues` are list data structures in Redis that hold tuples of [job_class, arguments]. They contain individual requests for running a job.
-3. `Threads`(aka `ServerThreds` or `ProcessorThreads`) - contain instances of `Sidekiq::Processors` that pull from queue or many queues and perform work. `Machines` have many `Processes`, and each `Process` has many `Threads` which depend on concurrency. `INCREASES CONCURRENCY`
+3. `Threads`(aka `ServerThreads` or `ProcessorThreads`) - contain instances of `Sidekiq::Processors` that pull from queue or many queues and perform work. `Machines` have many `Processes`, and each `Process` has many `Threads` which depend on concurrency. `INCREASES CONCURRENCY`
  - Processors call `perform` method on workers.
     i.e. of a process on my laptop (`server`) can be invoked via `sidekiq -r some_job.rb`, which will have `5 threads` (or whatever we give it). I can also run another process in another terminal windows with the same command
  1. (# ~~The Processor is a standalone thread~~ - TBC, most likely taken from vid)
@@ -56,17 +56,17 @@ Sidekiq connects to Redis Pool, but never to Redis directly
  	- for Redis scaling - we want a lot of small commands, instead of fewer long slow commands. don't lock the loop!!!
 - ✅`perform_async` is better than `perform_at`
  	- consider BigO of each command. See also [Big O cheatsheet](https://www.bigocheatsheet.com/)
-- 🛑`Job Uniqueness` libraries kill performance, avoid them. Job's should not rely on idempotency and should be written correctly
+- 🛑`Job Uniqueness` libraries kill performance, avoid them. Jobs should not rely on uniqueness locks; make them idempotent instead
 - 🛑`Locks` can be another source of extra Redis commands(locks from other plug ins or pro/enterprise) -> SUPER SLOW.
 - 🚧`Fan-outs`(when a job schedules other jobs) create extra Redis load, but not that much
 - ✅`push_bulk` use it anywhere possible! it eliminates `Round Trip Time (RTT)` and waiting for connection
 - 🚧`Thread` count (therefore Redis connection count) slows down Redis:
- 	- i.e. 100-connections DB can support twice ops/sec more that 3000-connections DB
+ 	- e.g. a 100-connections DB can support twice as many ops/sec as a 3000-connections DB
 
 ---
 ## `perform_async` vs `perform_at`
 
-`perform_async` is fast `BigO(2)` ⚡️
+`perform_async` is fast `O(1)` ⚡️
 
 - On insert: ([SADD](https://redis.io/docs/latest/commands/sadd/)) and ([LPUSH](https://redis.io/commands/lpush/)), and
 - On execution: ([BRPOP](https://redis.io/commands/brpop/))
@@ -78,9 +78,9 @@ LPUSH           0(1)
 BRPOP           0(N)
 ```
 
-`perform_at` is 🐌 `O(n log (n))`and is often used to "smear" load into the future:
+`perform_at` is 🐌 `O(log N)` and is often used to "smear" load into the future:
 
-- On insert: it calls [`ZADD`](https://redis.io/commands/zadd/) Redis command which adds to a sorted list
+- On insert: it calls [`ZADD`](https://redis.io/commands/zadd/) Redis command which adds to a sorted set
 - On execution: moves jobs from the scheduled set to a queue with 3
 commands:
 
@@ -210,7 +210,7 @@ Control saturation by decreasing utilization:
 
 ## Lab takeaways
 
-`Sidekiq::Stats.new` are handy, but wont get your as far as digging through `Sidekiq::CLI.instance`
+`Sidekiq::Stats.new` are handy, but won't get you as far as digging through `Sidekiq::CLI.instance`
 
 ```ruby
 # UTILIZATION
@@ -285,9 +285,9 @@ most applications fall in the 50-75%-of-a-jobs-time-is-in-IO range, so the defau
 ---
 Video takeaways
 
-- handfull of queues (i.e. `under minute`, `under_hour`, `under_6_hours` are better making SLO easier to read and monitor
+- handful of queues (i.e. `under minute`, `under_hour`, `under_6_hours` are better making SLO easier to read and monitor
 - Floods of a particular job type can be solved with weighting + longer SLOs
-- read-replica queues is a good stratagey. Consider Replica lagDB => read global txn_id to takle it (`perform(args, txn_id`) OR read replica lag(but this is not 100% accurate)
+- read-replica queues is a good strategy. Consider Replica lagDB => read global txn_id to tackle it (`perform(args, txn_id`) OR read replica lag(but this is not 100% accurate)
 
 ---
 
@@ -296,8 +296,8 @@ Video takeaways
 - `Sidekiq processes`, because each has its own GVL, are always working in `parallel`.
 - but `Threads` in CRuby are only working in parallel part of the time.
 
-- In JRuby or TruffleRuby, threads can work (almost) entirely in parallel. So there thread == a queueing theory “server”
-- in MRI / CRubyeach `Ractor` is a queueing theory “server”, because `Ractors` can execute in parallel.
+- In JRuby or TruffleRuby, threads can work (almost) entirely in parallel. So each thread == a queueing theory “server”
+- in MRI / CRuby each `Ractor` is a queueing theory “server”, because `Ractors` can execute in parallel.
 
 - If you’re using CRuby, only run 1 Sidekiq process per vCPU/CPU core available to the machine.
 - With JRuby or TruffleRuby, you’ll want one Sidekiq thread per core, so concurrency should not exceed the core count.

@@ -17,7 +17,7 @@ gallery:
 - url: assets/images/art/startrail.jpg
   image_path: assets/images/art/startrail.jpg
   alt: "startrail camping"
-  title: "SA, Robe camping under the startrails"
+  title: "SA, Robe camping under the star trails"
 ---
 
 {%

@@ -31,11 +31,11 @@ class Anton
   def tech_stack
     Ruby / Rails / Python / HTMX
     Postgres / Redis
-    OpenTelemetry / DataDog / Sentry
+    OpenTelemetry / Datadog / Sentry
     Atlassian / Jira / Confluence
     Docker
     AWS / Proxmox
-    JupyterLabs
+    JupyterLab
     CrowdStrike
   end
 
@@ -67,7 +67,7 @@ end
 
 ![Anton's top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=friendlyantz&show_icons=true&title_color=f6c32c&icon_color=f6c32c&text_color=9f9f9f&bg_color=151515&count_private=true&layout=compact)
 
-![Visitors](https://visitor-badge.glitch.me/badge?page_id=friendlyantz.friendlyantz) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat&logo=github)](https://github.com/friendlyantz?tab=repositories) [![Open Source Love](https://badges.frapsoft.com/os/v2/open-source.svg?v=103)](https://github.com/friendlyantz?tab=stars)
+ [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat&logo=github)](https://github.com/friendlyantz?tab=repositories) [![Open Source Love](https://badges.frapsoft.com/os/v2/open-source.svg?v=103)](https://github.com/friendlyantz?tab=stars)
 [![Linkedin Badge](https://img.shields.io/badge/-panteleev-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/panteleev/)](https://www.linkedin.com/in/panteleev/)
 
 I am a very keen kitesurfer btw! Here is a pic from our Christmas ride in Santa costumes across the bay in Melbs

@@ -64,7 +64,7 @@ class Friendlyantz
 
 ---
 
-Ruby Conf AU - Sydney2024
+RubyConf AU 2024 - Sydney
 
 <img height="500" alt="image" src="https://pbs.twimg.com/media/GK-BCCTawAAzlHT?format=jpg&name=large">
 
@@ -286,7 +286,7 @@ end
 ActiveRecord::LogSubscriber.attach_to :active_record
 ```
 
-[sauce]([https://www.mayerdan.com/ruby/2022/06/27/rails-query-tracing](https://www.mayerdan.com/ruby/2022/06/27/rails-query-tracing))
+[sauce](https://www.mayerdan.com/ruby/2022/06/27/rails-query-tracing)
 
 ---
 
@@ -295,7 +295,7 @@ ActiveRecord::LogSubscriber.attach_to :active_record
 ---
 
 - [Sidekiq](https://github.com/mperham/sidekiq/wiki/Active-Job)- Redis backed. does not need Rails!
-- [Good Job](https://github.com/bensheldon/good_job#readme) - PostgreSQL backed. needs Rails
+- [GoodJob](https://github.com/bensheldon/good_job#readme) - PostgreSQL backed. needs Rails
 - [Resque](https://github.com/resque/resque/wiki/ActiveJob) - Redis-backed. does not need Rails!
 - [Solid Queue](https://github.com/rails/solid_queue) - new Rails OG. MySQL, PostgreSQL or SQLite backed. inspired by `Resque` and `GoodJob`
 - [Que](https://github.com/que-rb/que#additional-rails-specific-setup)
@@ -341,7 +341,7 @@ LalaMailer.notify.deliver_now
 - ActiveStorage
 - Routing -> try Hanami, Sinatra, etc
 - [Zeitwerk](https://github.com/fxn/zeitwerk) code loader for Ruby, used in Rails now
-- [brakeman](https://github.com/presidentbeef/brakeman) - will be part of Rails 8 by default
+- [brakeman](https://github.com/presidentbeef/brakeman) - included by default in new apps since Rails 7.2
 
 ---
 
@@ -391,7 +391,7 @@ rails new myapp --minimal
 
 # References
 
-1. [free Rake course at 'graceful.dev' by Avdi Grim](https://graceful.dev/courses/the-freebies/modules/rake-and-project-automation/topic/episode-129-rake/)
+1. [free Rake course at 'graceful.dev' by Avdi Grimm](https://graceful.dev/courses/the-freebies/modules/rake-and-project-automation/topic/episode-129-rake/)
 2. [rubyonrails guides](https://guides.rubyonrails.org)
 3. [Ruby on Rulers by Noah Gibbs](https://github.com/noahgibbs/rulers)
 4. [rebuilding Rails by Noah Gibbs](https://rubyandrails.info/books/rebuilding-rails)

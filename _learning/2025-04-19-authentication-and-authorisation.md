@@ -29,12 +29,12 @@ https://github.com/cedarcode/webauthn-ruby
 ## Models [^1]
 - [ ] DAC - Discretionary 
 	- [ ] every user has a permission to another resource - similar to linux file system
-	- [ ] Problems: has to many permission/role objects, which can be mitigated by joining users into groups for example
+	- [ ] Problems: has too many permission/role objects, which can be mitigated by joining users into groups for example
 - [ ] MAC - Mandatory
 	- [ ] Further reading:
 		- [ ] Bell & LaPadula (mid-level sec)
 		- [ ] Chinese Wall
-- [ ] RBAC - Role Based (i.e Kubernetes), Zero gem is clasic example in Ruby
+- [ ] RBAC - Role Based (i.e Kubernetes), Zero gem is a classic example in Ruby
 	- [ ] still not flexible due to amount of roles
 - [ ] ABAC - Attribute-based
 	- [ ] adds context

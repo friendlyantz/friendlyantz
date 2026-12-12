@@ -63,7 +63,7 @@ Shortcuts I use on Mac that I think are useful and does not cause conflicts with
 - replace `:%s/ladida/dududu`
 - Ruby linting `:! rubocop -A %`
 - `va{V` - select all in {}block and switch to line mode, press `o` to jump between {}
-- regex command to bulk replace selected: `:` auto-incerts this`:'<,'>` then type the following`s/\(\w.*\)/your new data = \1;`
+- regex command to bulk replace selected: `:` auto-inserts this`:'<,'>` then type the following`s/\(\w.*\)/your new data = \1;`
 - increment sequentially the selection `g<C-a>`
 - fix indentation of all paragraph `=ap`
 - jump to prev file `<C-^>`

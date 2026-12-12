@@ -20,12 +20,12 @@ tags:
 
 ---
 
-- [JavaScript30 challange by WesBos](https://courses.wesbos.com/)
+- [JavaScript30 challenge by WesBos](https://courses.wesbos.com/)
 - [My Repo](https://github.com/friendlyantz/JavaScript30)
 
 # Notes
 
-- Array operations from D4 is really useful fundamentals
+- Array operations from D4 are really useful fundamentals
 - alternative to `console.log()` is `console.table(fullNames);`
 
 # Day 3: CSS variables

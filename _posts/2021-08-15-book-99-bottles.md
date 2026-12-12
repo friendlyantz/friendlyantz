@@ -46,7 +46,7 @@ Since form follows function, good code can also be defined simply, and somewhat 
 
 ---
 
-metrics are a crowd-sourced opinions about the quality of code.
+metrics are crowd-sourced opinions about the quality of code.
 
 ---
 Chapter 2
@@ -73,7 +73,7 @@ Testing, done well, speeds development and lowers costs. Unfortunately it’s al
 
 ---
 
-Chapterr 3
+Chapter 3
 
 If the problem is solved, and you choose to refactor now rather than later, you pay the opportunity cost of not being able to work on other problems. Spending time "improving" code based purely on aesthetics may not be the best use of your precious time.
 
@@ -89,14 +89,15 @@ Conditionals are the bane of OO.
 ---
 
 Flocking Rules
-1. Selectthethingsthataremostalike.
-2. Findthesmallestdifferencebetweenthem.
-3. Makethesimplestchangethatwillremovethatdifference.
+1. Select the things that are most alike.
+2. Find the smallest difference between them.
+3. Make the simplest change that will remove that difference.
 
 Changes to code can be subdivided into four distinct steps:
-1. parsethenewcode
-2. parseandexecuteit
-3. parse,executeanduseitsresult 4. deleteunusedcode
+1. parse the new code
+2. parse and execute it
+3. parse, execute and use its result
+4. delete unused code
 
 Flocking - The group’s behavior is the result of a continuous series of small decisions being made by each participating individual:
 1. Alignment-Steer towards the average heading of neighbors
@@ -210,14 +211,14 @@ The cure for Primitive Obsession is to create a new class to use in place of the
 
 5.2.1 Unlike bottles, numbers aren’t things—they’re ideas, albeit ones so ubiquitous that you’ve likely forgotten how abstract and unlikely they are. Numbers are symbols used to describe quantities of things. They don’t physically exist. You can pick up a bottle, but you cannot pick up a "six."
 BottleNumber is more concrete. ContainerNumber is more abstract.
-The tie-breaker here is that the "name things at one higher level of abstraction" rule applies more to methods than to classes, but this rule applies more to methods than to classes
+The tie-breaker here is that the "name things at one higher level of abstraction" rule applies more to methods than to classes.
 Name methods after what they mean, classes can be named after what they are.
 
 5.2.3 Extracting BottleNumber
-1. parsethenewcode 
-2. parseandexecuteit
-3. parse,executeanduseitsresult
-4. deleteunusedcode
+1. parse the new code 
+2. parse and execute it
+3. parse, execute and use its result
+4. delete unused code
 
 
 5.2.4. Steps for removing an argument using one-line changes:
@@ -231,7 +232,7 @@ def container(delete_me=nil)
 # BottleNumber.new(number).container(number)
 BottleNumber.new(number).container
 ```
-3. Finally,deletetheargumentfromthemethoddefinition
+3. Finally, delete the argument from the method definition
 ```ruby
 def container
 ```
@@ -290,10 +291,10 @@ In OO, polymorphism refers to the idea of having many different kinds of objects
 6.3.3. Prevailing with Polymorphism
 
 Polymorphism, and the remainder of this refactoring is just more of the same. Here’s a list of the recipe’s steps:
-1. Createasubclasstostandinforthevalueuponwhichyouswitch.
-a. Copyonemethodthatswitchesonthatvalueintothesubclass.
-b. Inthesubclass,removeeverythingbutthetruebranchofthe conditional.
+1. Create a subclass to stand in for the value upon which you switch.
+a. Copy one method that switches on that value into the subclass.
+b. In the subclass, remove everything but the true branch of the conditional.
 i. At this point, create a factory if it does not yet exist, and ii. Add this subclass to the factory if not yet included.
-c. Inthesuperclass,removeeverythingbutthefalsebranchofthe conditional.
-d. Repeatstepsa-cuntilallmethodsthatswitchonthevalueare dispersed.
-2. Iterateuntilasubclassexistsforeverydifferentvalueuponwhichyou switch.
+c. In the superclass, remove everything but the false branch of the conditional.
+d. Repeat steps a-c until all methods that switch on the value are dispersed.
+2. Iterate until a subclass exists for every different value upon which you switch.

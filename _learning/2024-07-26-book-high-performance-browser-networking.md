@@ -1,5 +1,5 @@
 ---
-excerpt: "Book notes: High PerformanceBrowser Networking"
+excerpt: "Book notes: High Performance Browser Networking"
 collection: learning
 categories:
   - software_engineering
@@ -33,7 +33,7 @@ https://hpbn.co/
 	- NOTE: 100-200ms is human perceptible “lag”
 Content delivery network (CDN) is addressing this
 
-> Bufferbloat in Your Local Router - routers ome with large buffers, but it breaks TCP’s congestion avoidance mechanisms. CoDel active queue management algorithm is solving this ([see more](https://queue.acm.org/detail.cfm?id=2209336))
+> Bufferbloat in Your Local Router - routers come with large buffers, but it breaks TCP’s congestion avoidance mechanisms. CoDel active queue management algorithm is solving this ([see more](https://queue.acm.org/detail.cfm?id=2209336))
 
 ## Last-Mile Latency
 
@@ -120,7 +120,7 @@ Hence:
 
 ## IPv{1,2,3,5}
 
-IPv4 - v4 is homage / heritage of a TCP/IP 1984 v4 draft, which resulted in
+IPv4 - v4 is homage / heritage of a TCP/IP 1981 v4 draft, which resulted in
 - RFC 791—Internet Protocol
 - RFC 793—Transmission Control Protocol
 Internet Stream Protocol (ST), which never took off, meant to take v5

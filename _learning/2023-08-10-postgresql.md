@@ -1,6 +1,6 @@
 ---
 
-title: PostreSQL
+title: PostgreSQL
 permalink: /postgresql/
 excerpt: my findings and tricks
 collection: learning
@@ -14,7 +14,7 @@ toc_sticky: true
 ---
 
 
-# Must have extentions
+# Must have extensions
 
 1. **[pg_stat_statements](https://www.crunchydata.com/blog/tentative-smarter-query-optimization-in-postgres-starts-with-pg_stat_statements)** (std contrib package) - see 'Query Performance' below
 2. **[auto_explain](https://www.postgresql.org/docs/current/auto-explain.html)**(std contrib package) - custom config is necessary, see details below
@@ -64,7 +64,7 @@ CREATE EXTENSION pg_stat_statements;
 - [ ] Creating Custom Postgres Data Types in Rails
 
 ---
-tod[]()o
+TODO
 
 ```ruby
  User.where("user_actions_overrides -> 'company' ->> 'can_manage_users' = ?", 'true')
@@ -360,7 +360,7 @@ STATEMENT: alter table pgbench_accounts add primary key (aid)
 
 You can set `work_mem`:
 
-1. in config / gloabally
+1. in config / globally
 2. per-connection, or per-statement basis, using the `SET` command. (*You may want to combine a SET command first, together with `EXPLAIN ANALYZE`, to verify the exact temporary file creation behaviour.*)
 
  **Why?**: Postgres ships with a very low default for the work_mem setting that is used for regular operations. By default this only allows for **4 MB of memory** used for sorting and grouping operations.
@@ -533,7 +533,7 @@ SELECT
 
 **Pros:**
 
-- Misspellings are no problemmatching
+- Misspellings are no problem when matching
 - Searches are case insensitive
 - Searches can be indexed
 
@@ -748,7 +748,9 @@ EXPLAIN commands
 
 ## EXPLAIN
 
-![[explain.png]]---
+![[explain.png]]
+
+---
 
 ## EXPLAIN (ANALYZE)
 
@@ -1218,7 +1220,7 @@ My sandbox:
 
 - <https://github.com/friendlyantz/demystifying-postgres>
 
-PGAnayle Books:
+pganalyze Books:
 
 - [Tuning autovacuum for best Postgres performance](https://resources.pganalyze.com/pganalyze_Tuning_autovacuum_for_best_Postgres_performance.pdf)
 - [Advanced Database Programming with Rails and Postgres](https://resources.pganalyze.com/pganalyze_Advanced+Database+Programming+with+Rails.pdf)

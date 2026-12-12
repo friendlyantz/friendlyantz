@@ -18,11 +18,11 @@ permalink: /prompt-engineering
 ---
 
 Temperature, Top-K, top-P
-<img src="temp topp topK.png" alt="drawing" width="500"/>
+![[temp topp topK.png|500]]
 
 ---
 
-## Temperate (0…1)
+## Temperature (0…1)
 - `0` - predictable, ‘dry’, sober
 - `1` - most creative
 
@@ -68,7 +68,7 @@ As a general starting point:
 
 ---
 ## General prompting / zero shot
-- I.e. Classify movie reviews as POSITIVE, NEUTRAL or NEGATIVE.
+- E.g. Classify movie reviews as POSITIVE, NEUTRAL or NEGATIVE.
 
 ---
 ## One-shot & few-shot 

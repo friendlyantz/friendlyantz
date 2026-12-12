@@ -16,13 +16,13 @@ bash <(curl -s https://setup.photoprism.app/ubuntu/install-docker.sh)
 ```
 # config
 
-- [ ] Ensure you change password for 1. Client and MarianDB from _insecure_ default password
-- [ ] Also when mounting volumes be explicit and state full path i.e. `/home/friendlyantz/Pictures/photoprism_originals` instead of `~/Pictures/photoprism_originals` as the latter can put `Pictures` forlder under `/root` instead of `/home/friendlyantz`
+- [ ] Ensure you change password for 1. Client and MariaDB from _insecure_ default password
+- [ ] Also when mounting volumes be explicit and state full path i.e. `/home/friendlyantz/Pictures/photoprism_originals` instead of `~/Pictures/photoprism_originals` as the latter can put `Pictures` folder under `/root` instead of `/home/friendlyantz`
 ```yml
       - "/home/friendlyantz/Pictures/photoprism_originals:/photoprism/originals"               # Original media files (DO NOT REMOVE)
       - "/home/friendlyantz/Pictures/Archive:/photoprism/originals/archive" # *Additional* media folders can be mounted like this
 ```
-> Also, 1st line is for originals, 2nd for additional folders. Left side is your local path, right side is the path inside the container and will be displayed in UI are `/archive` in this case.
+> Also, 1st line is for originals, 2nd for additional folders. Left side is your local path, right side is the path inside the container and will be displayed in UI as `/archive` in this case.
 
 ### docker compose up
 
@@ -30,7 +30,7 @@ bash <(curl -s https://setup.photoprism.app/ubuntu/install-docker.sh)
 sudo docker compose up -d
 ```
 
-#### set up auto boot docker compose up in case of reboot/powerloss
+#### set up auto boot docker compose up in case of reboot/power loss
 ```sh
 sudo vi /etc/systemd/system/photoprism_docker_compose_up.service
 ```

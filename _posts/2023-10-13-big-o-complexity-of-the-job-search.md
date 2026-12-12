@@ -1,6 +1,6 @@
 ---
 title: My talk at Ruby Oceania in Melbourne - BigO complexity of the job search
-excerpt: tip and tricks to help with interviewing or how to become a FAANG CTO in 10 easy steps
+excerpt: tips and tricks to help with interviewing or how to become a FAANG CTO in 10 easy steps
 collection: learning
 categories:
   - software_engineering
@@ -56,7 +56,7 @@ class Friendlyantz
 ---
 # If made redundant
 - go to Fair Work - book Unfair dismissal consultation on day 1
-- you will get a free 1hr sessions with top pro-bono lawyers (wait is about a week+)
+- you will get a free 1hr session with top pro-bono lawyers (wait is about a week+)
 - you have 21 days to apply. 
 
 ---
@@ -89,7 +89,7 @@ class Friendlyantz
 
 ---
 ## don't waste time tailoring every application
-	HR's don't care, just get a meeting
+	HR doesn't care, just get a meeting
 	- linkedin jobs
 	- indeed.com
 
@@ -98,8 +98,8 @@ class Friendlyantz
 
 ---
 ## have a beautiful story
-- why you looking for change
-- what are you looking in a new company
+- why you're looking for a change
+- what you're looking for in a new company
 - try to avoid money discussion
 
 ---
@@ -118,7 +118,7 @@ Understand basic algorithms (contested topic)
 ---
 ## understand basic data structures
 		- static VS dynamic Arrays / String 
-		- HasMap
+		- HashMap
 		- LinkedLists / Nodes
 		- Queue / Stack
 
@@ -136,7 +136,7 @@ Understand basic algorithms (contested topic)
 
 ---
 ## understand recursion
-	- preparetion / check
+	- preparation / check
 	- recurse step
 	- go back the stack
 ## understand tree traversal
@@ -145,7 +145,7 @@ Understand basic algorithms (contested topic)
 ## understand basic sorting
  ```
 - bubble
-- quicksot
+- quicksort
 - heap sort
 - merge sort
 ```
@@ -159,9 +159,9 @@ Understand basic algorithms (contested topic)
 ---
 BigO basic rules:
 - constants are ignored
-- worst case is generally is considered
-- every loop is an n-complexity. loop = O(n), loop-withi-a-loop = 0(n^2), etc
-- if you half your input in every iteration, it's generally O(log n)
+- worst case is generally considered
+- every loop is an n-complexity. loop = O(n), loop-within-a-loop = O(n^2), etc
+- if you halve your input in every iteration, it's generally O(log n)
 
 ---
 ## do basic LeetCode challenges
@@ -171,7 +171,7 @@ BigO basic rules:
 ---
 familiarise with HackerRank platform
 	some companies use it to do take home test, 
-	so you need to be comfy with it's quirks, but practice on LeetCode
+	so you need to be comfy with its quirks, but practice on LeetCode
 
 ---
 use chatGPT 
@@ -182,7 +182,7 @@ Put MAJOR effort with any coding assignments
 - provide a test suite, 
 - review before submitting.
 - have good README and ideally [Makefile](https://gist.github.com/friendlyantz/3b92838e1e0361c78b23b05abdd17086)
-- may be add basic [CI script / makefile](https://gist.github.com/friendlyantz/7b7075525fe67719202648374fcf1325) for GitHub Actions
+- maybe add basic [CI script / makefile](https://gist.github.com/friendlyantz/7b7075525fe67719202648374fcf1325) for GitHub Actions
 - search GitHub for already submitted solutions for some inspiration and ideas
 
 ---
@@ -220,24 +220,24 @@ Other resources
 - understanding basic designs of
 	- messaging app, shopping app, social app, link shortener etc
 - watch mock interviews with big guns 
-	- -> heaps on YouTube, i.e. [Exponent channel](https://www.youtube.com/watch?v=Z-0g_aJL5Fw)
+	- -> heaps on YouTube, e.g. [Exponent channel](https://www.youtube.com/watch?v=Z-0g_aJL5Fw)
 - skim [system design primer](https://github.com/donnemartin/system-design-primer)
 
 ---
-## [Design Data Intensive book](https://dataintensive.net/)
-- quick [youTube overview of all chapters](https://www.youtube.com/watch?v=PdtlXdse7pw&list=PL4KdJM8LzAMecwInbBK5GJ3Anz-ts75RQ) 
+## [Designing Data-Intensive Applications book](https://dataintensive.net/)
+- quick [YouTube overview of all chapters](https://www.youtube.com/watch?v=PdtlXdse7pw&list=PL4KdJM8LzAMecwInbBK5GJ3Anz-ts75RQ) 
 - quite rich book, but gives a lot of food for thought for modern distributed system design that will put you way ahead of competition. 
 
 ---
 ## Familiarise yourself with [Excalidraw](https://excalidraw.com/) 
-- everyone uses it for diagraming
+- everyone uses it for diagramming
 - on the right you can load awesome icons
 
 ---
 
 ## Typical System Design timing
 
-- 5-10min: define function and non-functional requirements
+- 5-10min: define functional and non-functional requirements
 - 10-15min: high-level system design of all components. from CDN down to DB
 - 10-15min: in-depth review of components
 - 10-15min: wrap up, review, discussion of changes
@@ -250,7 +250,7 @@ Other resources
 ---
 # Offer
 
-- Negotiate -> [RubyConf talk "A People Pleasers Guide to Salary Negotiation" - Colleen Lavin'](https://www.youtube.com/watch?v=4EoMYQ6fmss)
+- Negotiate -> [RubyConf talk "A People Pleaser's Guide to Salary Negotiation" - Colleen Lavin](https://www.youtube.com/watch?v=4EoMYQ6fmss)
 - try to align timing for few offers
 - time to think - 3-5days. for startups very short
 - be proactive with communication, firm and polite - communicate often
@@ -263,7 +263,7 @@ Other resources
 - eat healthy and exercise
 - don't give up
 - don't waste time and mix your activities
-- participate in meetups and bookclubs
+- participate in meetups and book clubs
 - learn and keep the dopamine loop
 
 ---

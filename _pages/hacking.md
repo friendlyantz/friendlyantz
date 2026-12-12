@@ -10,8 +10,8 @@ classes: wide
 * Table of contents (do not remove this line)
 {:toc}
 
-[Check privacy of your browser by EFF foundation](https://coveryourtracks.eff.org/)
+[Check privacy of your browser by the EFF](https://coveryourtracks.eff.org/)
 
-[100 Days of Code Challange]({% post_url 2022-10-29-100-days-of-code-day-1 %})
+[100 Days of Code Challenge]({% post_url 2022-10-29-100-days-of-code-day-1 %})
 
-[Book -> HACKING: THE ART OF EXPLOITATION](https://repo.zenk-security.com/Magazine%20E-book/Hacking-%20The%20Art%20of%20Exploitation%20(2nd%20ed.%202008)%20-%20Erickson.pdf)
+[Book -> HACKING: THE ART OF EXPLOITATION](https://nostarch.com/hacking2.htm)

@@ -6,7 +6,7 @@ tags:
   - software_engineering
   - learning
   - ai
-  - "#mcp"
+  - mcp
 toc: true
 toc_sticky: true
 title: "Ruby Melbourne talk: speed-run on AI and MCP with Ruby"
@@ -63,7 +63,7 @@ end
 
 ---
 
-## Temperate (0…1)
+## Temperature (0…1)
 
 - `0` - predictable, ‘dry’, sober
 - `1` - most creative
@@ -281,5 +281,5 @@ chat history
 
 REFERENCES:
 
-- [Prompt engineering paper](https://drive.google.com/file/d/1AbaBYbEa_EbPelsT40-vj64L-2IwUJHy/view) by google
+- [Prompt engineering paper](https://drive.google.com/file/d/1AbaBYbEa_EbPelsT40-vj64L-2IwUJHy/view) by Google
 - [https://docs.anthropic.com/en/docs/mcp](https://docs.anthropic.com/en/docs/mcp)

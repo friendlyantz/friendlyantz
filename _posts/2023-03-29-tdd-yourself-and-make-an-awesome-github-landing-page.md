@@ -1,5 +1,5 @@
 ---
-title: "My talk at Ruby on Rails Oceania in Melbourne slides"
+title: "My TDD talk at Ruby on Rails Oceania in Melbourne: slides"
 permalink: /roro-melbourne-tdd-and-github-landing-page/
 # last_modified_at: 2016-11-03T11:13:12-04:00
 collection: learning
@@ -19,7 +19,7 @@ header:
     provider: youtube
 ---
 
-## TDD Yourself And Make An Awesome Github Landing Page
+## TDD Yourself And Make An Awesome GitHub Landing Page
 
 
 ##### You don't need anything to start TDD
@@ -133,7 +133,7 @@ Source / Branch: `your_master_branch`
 
 ---
 
-##### Add JAMStack Framwork
+##### Add Jamstack Framework
 
 ##### Jekyll
 

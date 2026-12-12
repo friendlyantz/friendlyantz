@@ -1,5 +1,5 @@
 ---
-excerpt: My open telemetry notes
+excerpt: My OpenTelemetry notes
 collection: learning
 categories:
   - software_engineering
@@ -41,5 +41,5 @@ Propagation is the mechanism that moves data between services and processes. Alt
 
 ---
 
-# OTLP - wire protocol for OpenTelemetry (supports gRPC and HTTP over Protobu and HTTP over JSON)
+# OTLP - wire protocol for OpenTelemetry (supports gRPC and HTTP over Protobuf and HTTP over JSON)
 <img width="722" alt="image" src="https://user-images.githubusercontent.com/70934030/228970631-a3c68289-5e16-4e54-acf3-00c5f1b0180e.png">

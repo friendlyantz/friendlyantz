@@ -14,7 +14,7 @@ permalink: fpv
 # TODO / MEMOs
 
 - [ ] ExpressLRS presets might be required after flashing new firmware! 50Hz longrange/Cinematic
-- [ ] BetaFlight ports -> might be required to be re-anabled (check below)
+- [ ] BetaFlight ports -> might be required to be re-enabled (check below)
 - [ ] BetaFlight PID -> throttle and motor setting -> reduce from 100% to 60-70%. don't go below 50%
 # Batteries
 
@@ -28,11 +28,11 @@ permalink: fpv
 # RX/TX
 
 ELRS - do it via wifi: 
-power off TX, power on RX, wait for wifihotspot -> password `expresslrs` or Launch ExpressLRS Wifi TX as well as TX hotspots from TX
+power off TX, power on RX, wait for wifi hotspot -> password `expresslrs` or Launch ExpressLRS Wifi TX as well as TX hotspots from TX
 ELRS configurator app: build RX and TX
-You don't have to re-flash ELRS after betaflight firmaware update
+You don't have to re-flash ELRS after betaflight firmware update
 
-Packet rate: 50hz -> longerst range
+Packet rate: 50hz -> longest range
 Telemetry: `STD`
 Switch Mode: `Wide`
 iFlight 2.4GHz TX /RX
@@ -40,9 +40,10 @@ http://10.0.0.1/
 
 DONT forget binding phrase
 
-sometimes it says when upld file over wifi 'not enough space' =>  just retry
+sometimes it says when uploading a file over wifi 'not enough space' =>  just retry
 
 IMPORTANT
+
 ```
 RX firmware.bin.gz
 TX firmware.bin
@@ -88,6 +89,7 @@ save
 ## 4.5 notes
 
 via CLI
+
 ```
 set osdgp-TODO
 set exlanding
@@ -140,6 +142,7 @@ https://youtu.be/ShnYLKmFTog?si=69ox5MCgrGgmayzk
 
 - DJI goggles 2 (not o3 unit) need to be on v1.05 firmware
 - in order to enable
+
 ```
 get osd_displayport_device
 

@@ -27,20 +27,20 @@ gallery:
 * Table of contents (do not remove this line)
 {:toc}
 
-Joining @saramic with his [100 Days of Code challange](https://saramic.github.io/100-days-of-code/code/2022/10/29/day-1.html)
+Joining @saramic with his [100 Days of Code challenge](https://saramic.github.io/100-days-of-code/code/2022/10/29/day-1.html)
 
-Fasting, exercising and coding seems like a universal fomula for success and happiness as everythings seems to follow through if you do these 3 simple steps ;D
+Fasting, exercising and coding seems like a universal formula for success and happiness as everything seems to follow through if you do these 3 simple steps ;D
 
 ## Day1: PicoW, ESP32, Elixir, Ruby, Flipper Zero, CO2 sensor, Advent of Code, just, mruby
 
 Don't know where to start with coding - so many exciting ideas and projects, here what I think I will do:
-1. prepere my 1st talk at Ruby /RoRo Melbourne meetup - will start simple - a GitHub user profile repo, but I might overcomplicate things with BDD and emojilanng or ...?
-1. try a functional language - already started peaking into Elixir, a sister language to Ruby, which I love
-1. hack my own wifi Network and open my garage door(which key was lost) with a [Flippper Zero](https://flipperzero.one/) + ESP32 dev board which I can't wait to receive very soon. [RougeMaster](https://github.com/RogueMaster/flipperzero-firmware-wPlugins) firmware for flipper + [Marauder](https://github.com/justcallmekoko/ESP32Marauder/wiki/Flipper-Zero) for wifi biz via ESP32 4tw 👾
+1. prepare my 1st talk at Ruby /RoRo Melbourne meetup - will start simple - a GitHub user profile repo, but I might overcomplicate things with BDD and emoji-lang or ...?
+1. try a functional language - already started peeking into Elixir, a sister language to Ruby, which I love
+1. hack my own wifi Network and open my garage door (whose key was lost) with a [Flipper Zero](https://flipperzero.one/) + ESP32 dev board which I can't wait to receive very soon. [RogueMaster](https://github.com/RogueMaster/flipperzero-firmware-wPlugins) firmware for flipper + [Marauder](https://github.com/justcallmekoko/ESP32Marauder/wiki/Flipper-Zero) for wifi biz via ESP32 4tw 👾
 1. build CO2 sensor /alarm with Raspberry Pico W
 1. Contribute to a Scientist / Refactorly project
 1. try `mruby` maybe and flash it on PicoW or esp32?
-1. try [just](https://github.com/casey/just) tool - alternative to the glorios `make`. It seems to be more friendly for beginners in some edge /challanging cases, and why not to try something new? It does not come by default in unix, sorry Mike.
+1. try [just](https://github.com/casey/just) tool - alternative to the glorious `make`. It seems to be more friendly for beginners in some edge /challenging cases, and why not try something new? It does not come by default in unix, sorry Mike.
 1.  Advent of code - 2021: Continue and hopefully finish; 2022: coming in December, holy gang of musketeers help me
 
 ## Day 2: Emojicode 🐽
@@ -48,16 +48,16 @@ Don't know where to start with coding - so many exciting ideas and projects, her
 Played for the first time with `emojicode` - a fun example of an [esoteric language](https://en.wikipedia.org/wiki/Esoteric_programming_language):
 > _"...a programming language designed to test the boundaries of computer programming language design, as a proof of concept, as software art, as a hacking interface to another language (particularly functional programming or procedural programming languages), or as a joke."_
 
-Last Ruby Meetup reminded and inspired me to play with it, also 'hacking' and it's error handling sounds like fun🎉🙀
+Last Ruby Meetup reminded and inspired me to play with it, also 'hacking' and its error handling sounds like fun🎉🙀
 
 Other languages I was considering were `Piet`, [Shakespeare](https://en.wikipedia.org/wiki/Shakespeare_programming_language) and `Chef` - because I love art, literature and cooking 😂
 
-I recon if you are a true and curious engineer - you definetly should play with some esoteric lang.
+I reckon if you are a true and curious engineer - you definitely should play with some esoteric lang.
 
 Emojicode sandbox repo ➡ [https://github.com/friendlyantz/emojicode-sandbox](https://github.com/friendlyantz/emojicode-sandbox)
 
 ## Day3: Kali Nethunter on Android
-4hrs of sleep later... it is a day_3 of 100DaysOfCode challange when I am (very)happily back to the Android Termux setting up Kali Nethunter, thanks for inspiration and amazing guide [@davidbombal](https://twitter.com/davidbombal)
+4hrs of sleep later... it is a day_3 of 100DaysOfCode challenge when I am (very)happily back to the Android Termux setting up Kali Nethunter, thanks for inspiration and amazing guide [@davidbombal](https://twitter.com/davidbombal)
 
 [David's instructions for rootless version install https://davidbombal.wiki/nhandroid](https://davidbombal.wiki/nhandroid)
 
@@ -73,7 +73,7 @@ Emojicode sandbox repo ➡ [https://github.com/friendlyantz/emojicode-sandbox](h
 Toying with `nmap`, pwnd my first Hack The Box(HTB) puzzle, using nmap and connecting via open port 23, used by unencrypted telnet protocol
 ## Day 6: nmap, ftp
 D6: learn how to probe open ports to determine service/version & OS info with `nmap -sV 10.129.0.9`
-> Mac does not have decent cli tool for accessing ftp(or I couldn't find one quickly). you can connect to FTP via Finder->Go->Connect to Server, but it's just UI. Other option to use `ncftp` that loggs use in as `anonymous` by default
+> Mac does not have decent cli tool for accessing ftp(or I couldn't find one quickly). you can connect to FTP via Finder->Go->Connect to Server, but it's just UI. Other option to use `ncftp` that logs you in as `anonymous` by default
 
 - hacking SMB on p445
 > Again Mac does not have decent alternative to Linux `smbclient`, seems like one of the biggies for MacOS [https://discussions.apple.com/thread/6408765](https://discussions.apple.com/thread/6408765) 
@@ -81,7 +81,7 @@ D6: learn how to probe open ports to determine service/version & OS info with `n
 ## Day 7: nmap, dns, tcp
 - DNS resolvers -> `scutil --dns`
 - classic lsof `lsof -i :9253 -nP -sTCP:LISTEN`
-- `nslookup google.com` - this is simple lookup, but if you need custom ports/etc, you need to go into interactive mode by just `nslookup` and setting your parms, refer `man nslookup`
+- `nslookup google.com` - this is simple lookup, but if you need custom ports/etc, you need to go into interactive mode by just `nslookup` and setting your params, refer `man nslookup`
 - Mac sys logs located here (i.e. Puma server logs): `tail -f ~/Library/Logs/puma-dev.log`
 
 TCP HTB: pwning Redis
@@ -108,22 +108,22 @@ day 9-11 involved hardware hacking and RTFM on RFID - it is an overwhelming rabb
 
 ## Day 12-14: NFC reverse engineering keys from reader intro/rtfm.
 Days 12-14: NFC reverse engineering keys from reader intro/rtfm.
-Aslo SubGhz - main vulnerability - you don’t need to decode, you just need to capture the signal
+Also SubGhz - main vulnerability - you don’t need to decode, you just need to capture the signal
 
 ## Day 15: Hardware with PicoW
-Back to Pico W Embedded software plaayground:
+Back to Pico W Embedded software playground:
 got 2 new boards to replace my cooked picow. 
 Connected to Dev Board I got from Alim which is great and shiny, but I suspect they screwed up wiring for buttons, so the input is 0, and no-input is 1, which we can dance around.
 Also managed to fire-up oled.
-Still struggling with CO2 sensor, connecting MicroPython with Adafruit hardware that originally designed for their CircuitPy is not straight forward. 
+Still struggling with CO2 sensor, connecting MicroPython with Adafruit hardware that was originally designed for their CircuitPython is not straightforward. 
 
 ## Day 18 - 19 bash scripting
-translating your solution is bash syntax is not easy. Learned basic control flow, bit or regex and args handling.  I think i might switch to something more useful
+translating your solution into bash syntax is not easy. Learned basic control flow, a bit of regex and args handling. I think I might switch to something more useful
 
 ## Day 20 - 24 exercism
-Ruby Exercism - love the mentoring and focusing on perfecting simle problems
+Ruby Exercism - love the mentoring and focusing on perfecting simple problems
 
-## Day 25 PostreSQL
+## Day 25 PostgreSQL
 ```sql
 CREATE DATABASE test
 `\l`

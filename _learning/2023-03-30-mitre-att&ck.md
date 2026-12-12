@@ -1,5 +1,6 @@
 ---
-excerpt: Mitre Att&Ck security framework
+title: MITRE ATT&CK
+excerpt: MITRE ATT&CK security framework
 collection: hacking
 categories:
   - software_engineering
@@ -8,7 +9,7 @@ tags:
   - security
   - hacking
 ---
-The MITRE ATTACK Framework is a curated knowledge base that tracks cyber adversary tactics and techniques
+The MITRE ATT&CK Framework is a curated knowledge base that tracks cyber adversary tactics and techniques
 
 TTPs (Tactics, Techniques, and Procedures):
 
@@ -18,7 +19,7 @@ TTPs (Tactics, Techniques, and Procedures):
 
 [Crowdstrike definition](https://www.crowdstrike.com/cybersecurity-101/mitre-attack-framework/) - start here
 
-[Mitre Att&Ck official security framework](https://attack.mitre.org/)
+[MITRE ATT&CK official security framework](https://attack.mitre.org/)
 
 [Enterprise Tactics](https://attack.mitre.org/tactics/enterprise/)
 
