@@ -6,6 +6,10 @@ ruby = "3.4.1" # refer githib actions supported ver
 description = "install dependencies"
 run = "bundle install"
 
+[tasks.server]
+description = "run server"
+run = "bundle exec jekyll serve"
+
 [tasks.lint]
 description = "lint Code"
 run = "bundle exec standardrb --fix"
