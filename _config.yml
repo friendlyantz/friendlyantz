@@ -114,7 +114,7 @@ author:
       icon: "fa fa-comments"
       url: "https://chat.openai.com/g/g-DGAmMaqvN-friendlyantz"
     - label: "Donations"
-      icon: "fa fa-money"
+      icon: "fas fa-fw fa-link"
       url: "https://ko-fi.com/friendlyantz"
     - label: "GitHub"
       icon: "fab fa-fw fa-github"
